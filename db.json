@@ -1,0 +1,55 @@
+{
+  "user": [
+    {
+      "name": "Adam",
+      "email": "unknown@outlook.com",
+      "userStatus": "inactive",
+      "paymentStatus": "Overdue",
+      "amount": "2000.00",
+      "id": "3249"
+    },
+    {
+      "id": "89cb",
+      "name": "Bob",
+      "email": "unknown@outlook.com",
+      "userStatus": "active",
+      "paymentStatus": "Unpaid",
+      "amount": "2000.00"
+    },
+    {
+      "name": "Ahmad",
+      "email": "unknown@outlook.com",
+      "userStatus": "active",
+      "paymentStatus": "Paid",
+      "amount": "200.00",
+      "id": "6fdb"
+    },
+    {
+      "id": "f1a4",
+      "name": "simple",
+      "email": "simple@gmail.com",
+      "userStatus": "active",
+      "paymentStatus": "Paid",
+      "amount": "111"
+    },
+    {
+      "id": "43c6",
+      "name": "user",
+      "email": "user@gmail.com",
+      "userStatus": "active",
+      "paymentStatus": "Paid",
+      "amount": "5050"
+    }
+  ],
+  "users": [
+    {
+      "id": "a848",
+      "name": "Hackersssssssss",
+      "image": "https://i.pinimg.com/736x/9d/44/3b/9d443bc42a0e29d578934d16a83eb3d0.jpg",
+      "company": "unknow",
+      "role": "admin",
+      "status": false,
+      "verified": false
+    }
+  ]
+}

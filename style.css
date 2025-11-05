@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding: 60px 50px;
+    background-color: #f7f7fc;
+    color: #25213B;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo1 {
+    display: flex;
+    gap: 20px;
+}
+
+span {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 18px;
+}
+
+span h2 {
+    color: #6D5BD0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+th,
+td {
+    padding: 16px 20px;
+    text-align: left;
+}
+
+tr.users {
+    background-color: #f4f2ff;
+    color: #6E6893;
+    font-weight: 600;
+}
+
+tr:nth-child(even):not(.users) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f0ff;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.addbtn {
+    background: linear-gradient(135deg, #6D5BD0, #4A3FB3);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    box-shadow: 0 3px 6px rgba(109, 91, 208, 0.3);
+}
+
+.addbtn:hover {
+    transform: scale(1.05);
+}
+
+.filter {
+    background-color: #6E6893;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+}
+
+.searchbox {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+.searchbox svg {
+    margin-right: 6px;
+    color: #6E6893;
+}
+
+.searchbox input {
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+.checkdel {
+    background-color: #e63946;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.btns {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    font-size: 18px;
+    line-height: 1;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 140px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+    z-index: 10;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 14px;
+    color: #25213B;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.payment {
+    display: inline-flex;
+    justify-content: center;
+    margin-top: 20px;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.payment-paid {
+    background-color: #e6f9f0;
+    color: #0d8f4f;
+    border: 1px solid #0d8f4f;
+}
+
+.payment-paid:hover {
+    background-color: #0d8f4f;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.payment-unpaid {
+    background-color: #fff4e6;
+    color: #d97706;
+    border: 1px solid #d97706;
+}
+
+.payment-unpaid:hover {
+    background-color: #d97706;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.payment-overdue {
+    background-color: #ffe6e6;
+    color: #d32f2f;
+    border: 1px solid #d32f2f;
+}
+
+.payment-overdue:hover {
+    background-color: #d32f2f;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 25px 30px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+dialog form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+dialog input,
+dialog select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+dialog button {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.savebtn,
+.updatebtn,
+.infobtn {
+    background-color: #6D5BD0;
+    color: #fff;
+}
+
+.savebtn:hover,
+.updatebtn:hover,
+.infobtn:hover {
+    background-color: #4a3fb3;
+}
+
+.cancelbtn,
+.cancelbtn1,
+.cancelbtn2,
+.cancelbtn3 {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.filter-buttons button {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    background: #f0f0f0;
+    border-radius: 6px;
+}
+
+.filter-buttons button.active {
+    background: linear-gradient(135deg, #6D5BD0, #4a3fb3);
+    color: #fff;
+    border-color: #6D5BD0;
+    transform: scale(1.08);
+    box-shadow: 0 4px 10px rgba(109, 91, 208, 0.4);
+}
+.status-active {
+    color: #1a73e8;
+
+}
+.status-inactive {
+    color: #6c6c6c;
+}
+

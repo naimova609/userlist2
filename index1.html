@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="./style1.css" />
+  </head>
+  <body>
+    <div class="box1">
+      <h1>Users</h1>
+      <button class="addbtn">+ NEW USER</button>
+    </div>
+    <br/><br/>
+    <table>
+      <thead>
+        <tr>
+          <th class="th1">
+            <div class="searchbox">
+              <input type="text" placeholder="Search user" class="search" />
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-search"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+                />
+              </svg>
+            </div>
+          </th>
+          <th class="th1"></th>
+          <th class="th1"></th>
+          <th class="th1"></th>
+          <th class="th1"><button class="delicon">Delete</button></th>
+          <th class="th1">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-person-lines-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5 6s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zM11 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zm2 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1zm0 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1z"
+              />
+            </svg>
+          </th>
+        </tr>
+        <tr>
+          <th>
+            <input
+              type="checkbox"
+            />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name&nbsp;&nbsp;<svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-arrow-up-short"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M8 12a.5.5 0 0 0 .5-.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 .5.5"
+              />
+            </svg>
+          </th>
+          <th>Company</th>
+          <th>Role</th>
+          <th>Verified</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody class="box"></tbody>
+    </table>
+    <dialog class="adddialog">
+        <form class="addform">
+            <h2>Add User</h2>
+            <input type="text" placeholder="Name" name="addname">
+            <input type="text" placeholder="Image" name="addimage">
+            <input type="text" placeholder="Company" name="addcompany">
+            <input type="text" placeholder="Role" name="addrole">
+            <select name="addstatus">
+                <option value="active">Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+            <select name="addverified">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <button type="submit" class="savebtn">Add User</button>
+            <button type="button" class="cancelbtn">Cancel</button>
+        </form>
+    </dialog>
+    <dialog class="editdialog">
+        <form class="editform">
+            <h2>edit User</h2>
+            <input type="text" placeholder="Name" name="editname">
+            <input type="text" placeholder="Image" name="editimage">
+            <input type="text" placeholder="Company" name="editcompany">
+            <input type="text" placeholder="Role" name="editrole">
+            <select name="editstatus">
+                <option value="active">Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+            <select name="editverified">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>
+            <button type="submit" class="updatebtn">Edit User</button>
+            <button type="button" class="cancelbtn">Cancel</button>
+        </form>
+    </dialog>
+  <script src="./main1.js"></script>
+  </body>
+</html>

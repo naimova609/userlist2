@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Table Heading</h1><br><br>
+    <section class="logo">
+        <section class="logo1">
+        <div class="filter-buttons logo1">
+            <button id="allBtn">All</button>
+            <button id="paidBtn">Paid</button>
+            <button id="unpaidBtn">Unpaid</button>
+            <button id="overdueBtn">Overdue</button>
+        </div>
+        </section>
+        <span>Total payable amount: <h2 class="totalAmount" id="totalAmount">$000.00 USD</h2></span>
+    </section><hr><br><br>
+    <table class="table">
+        <thead>
+            <tr>
+            <th>
+                <th><button class="filter"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-funnel-fill"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M1.5 1.5A.5.5 0 0 1 2 1h12a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.128.334L10 8.692V13.5a.5.5 0 0 1-.342.474l-3 1A.5.5 0 0 1 6 14.5V8.692L1.628 3.834A.5.5 0 0 1 1.5 3.5z" />
+                </svg>Filter</button></th>
+            </th>
+            <th><div class="searchbox">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                </svg><input type="text" placeholder="Search Users by Name" class="search"></div></th>
+                <th></th>
+                <th><button class="addbtn">+ ADD</button></th>
+                <th><button class="checkdel" style="display:none;">Delete Selected</button></th>
+            </tr>
+            <tr class="users">
+                <th><input type="checkbox"></th>
+                <th>Name</th>
+                <th>User Status</th>
+                <th>Payment Status</th>
+                <th>Amount</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody class="box"></tbody>
+    </table>
+    <dialog class="adddialog">
+        <form class="addform">
+            <h2>Add User</h2>
+            <input type="text" placeholder="Name" name="addname">
+            <input type="email" placeholder="Email" name="addemail">
+            <select name="userstatus" name="adduserstatus">
+                <option value="active">Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+            <select name="addpaymentstatus">
+                <option value="Paid">Paid</option>
+                <option value="Unpaid">Unpaid</option>
+                <option value="Overdue">Overdue</option>
+            </select>
+            <input type="text" placeholder="Amount" name="addamount">
+            <button type="submit" class="savebtn">ADD USER</button>
+            <button type="button" class="cancelbtn">Cancel</button>
+        </form>
+    </dialog>
+    <dialog class="editdialog">
+        <form class="editform">
+            <h2>Edit User</h2>
+            <input type="text" placeholder="Name" name="editname">
+            <input type="email" placeholder="Email" name="editemail">
+            <select name="edituserstatus">
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+            </select>
+            <select name="editpaymentstatus">
+                <option value="Paid">Paid</option>
+                <option value="Unpaid">Unpaid</option>
+                <option value="Overdue">Overdue</option>
+            </select>
+            <input type="text" placeholder="Amount" name="editamount">
+            <button class="updatebtn">EDIT USER</button>
+        </form><br>
+            <button class="cancelbtn1">Cancel</button>
+
+    </dialog>
+    <dialog class="infodialog">
+        <form class="infoform">
+            <h2>Info User</h2>
+            <input type="text" placeholder="Name" name="infoname">
+            <input type="email" placeholder="Email" name="infoemail">
+            <select name="userstatus" name="infouserstatus" id="">
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+            </select>
+            <select name="infopaymentstatus">
+                <option value="Paid">Paid</option>
+                <option value="Unpaid">Unpaid</option>
+                <option value="Overdue">Overdue</option>
+            </select>
+            <input type="text" placeholder="Amount" name="infoamount">
+            <button class="cancelbtn2">Close</button>
+        </form>
+    </dialog>
+</body>
+<script src="./main.js"></script>
+</html>
